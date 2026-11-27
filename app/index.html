@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Friday 2026 — Real Deals, Checked Today</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="deals.js"></script>
+<script defer src="logic.js"></script>
+<script defer src="cards.js"></script>
+<script defer src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <div class="brand"><span class="brand-mark">BF</span><span>BLACK FRIDAY <b>2026</b></span></div>
+    <p class="dateline">Prices checked <strong>27 Nov 2026</strong> · 16:00 WIB — every price checked today</p>
+    <h1>REAL DEALS, <em>CHECKED TODAY</em></h1>
+    <p class="lede">24 hand-checked price drops across 8 categories and 5 stores — every price was read or corroborated today.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="stats" aria-label="Board at a glance">
+    <div class="stat"><strong id="stat-count">24</strong><span>deals live</span></div>
+    <div class="stat"><strong id="stat-categories">8</strong><span>categories</span></div>
+    <div class="stat"><strong id="stat-stores">5</strong><span>stores</span></div>
+    <div class="stat"><strong id="stat-biggest">55%</strong><span>biggest cut</span></div>
+    <div class="stat wide"><strong id="stat-savings">$8,179.02</strong><span>total savings</span></div>
+  </section>
+
+  <section class="finder" aria-label="Find a deal">
+    <div class="controls">
+      <label class="search-field"><span>Search products</span><input id="q" type="search" placeholder="Try OLED, AirPods, Dyson…" autocomplete="off"></label>
+      <label><span>Category</span><select id="category"><option value="all">All categories</option></select></label>
+      <label><span>Store</span><select id="store"><option value="all">All stores</option></select></label>
+      <label><span>Discount</span><select id="discount"><option value="all">All discounts</option><option value="40">40%+ only</option><option value="25">25%+ only</option></select></label>
+      <label><span>Sort</span><select id="sort"><option value="discount">Biggest discount</option><option value="price">Lowest price</option></select></label>
+      <button id="reset" type="button">Reset</button>
+    </div>
+    <div class="result-line"><strong id="result-count">24 deals</strong><span id="active-note">Sorted by biggest discount, then lowest price</span></div>
+  </section>
+
+  <section id="grid" class="grid" aria-label="Deals"></section>
+</main>
+
+<footer class="wrap footer">
+  <p><strong>Checked 27 Nov 2026 at ~16:00 WIB.</strong> Prices in USD. “Verified” means the price was read on the live store page; “Reported” means independent deal roundups agreed while the store page resisted automated reading. Every link opens that product at its store.</p>
+</footer>
+</body>
+</html>

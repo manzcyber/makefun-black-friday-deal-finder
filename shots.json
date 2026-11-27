@@ -1,0 +1,6 @@
+[
+  { "file": "1-desktop.png", "path": "/", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "2-40plus.png", "path": "/?discount=40", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "3-phone.png", "path": "/", "viewport": { "width": 390, "height": 844 } },
+  { "file": "4-search.png", "path": "/?q=oled&store=Best%20Buy", "viewport": { "width": 1280, "height": 800 } }
+]
